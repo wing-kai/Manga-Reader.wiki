@@ -11,4 +11,4 @@ OS X 的**预览**实在太糟糕了，我的下载的漫画大部分都用autom
 
 所以我决定自己开发了这个Manga Reader
 
-![](./img/logo.png)
+![](https://raw.githubusercontent.com/wiki/wing-kai/Manga-Reader/img/logo.png)
